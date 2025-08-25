@@ -1,0 +1,462 @@
+[2024-05-17 23:41:40.732]: one time test 
+[2024-05-17 23:41:40.734]: message sent: counter/10/0/0 Duration: 10
+[2024-05-17 23:41:55.735]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1598.2(15982), lost percentage (lost count): 0.3306219496934051(5284), miss order percentage (miss order count): 3.128519584532599E-4(5), response time: 5463ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1598.5(15985), lost percentage (lost count): 0.32743196746950265(5234), miss order percentage (miss order count): 3.1279324366593683E-4(5), response time: 5463ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1597.9(15979), lost percentage (lost count): 0.3277426622441955(5237), miss order percentage (miss order count): 3.1291069528756495E-4(5), response time: 5463ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1598.1(15981), lost percentage (lost count): 0.32763907139728426(5236), miss order percentage (miss order count): 3.128715349477505E-4(5), response time: 5471ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1598.1(15981), lost percentage (lost count): 0.3277642200112634(5238), miss order percentage (miss order count): 3.128715349477505E-4(5), response time: 5471ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:41:55.735]: Finished receiving, total count: 79908
+[2024-05-17 23:41:55.735]: totalCount: 79908, totalMiss: 25, totalLost: 26229, totalResponseTime: 27326, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-17 23:41:55.736]: test finished
+[2024-05-17 23:42:24.437]: one time test 
+[2024-05-17 23:42:24.439]: message sent: counter/10/0/1 Duration: 10
+[2024-05-17 23:42:39.440]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 962.6(9626), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 5363ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 963.3(9633), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 5360ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 960.2(9602), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 5363ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 962.8(9628), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 5363ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 962.1(9621), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 5363ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:42:39.440]: Finished receiving, total count: 48110
+[2024-05-17 23:42:39.440]: totalCount: 48110, totalMiss: 0, totalLost: 0, totalResponseTime: 26807, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-17 23:42:39.441]: test finished
+[2024-05-17 23:44:43.400]: one time test 
+[2024-05-17 23:44:43.401]: message sent: counter/10/0/1 Duration: 10
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 894.0(8940), lost percentage (lost count): 0.030313199105145412(271), miss order percentage (miss order count): 2.2371364653243848E-4(2), response time: 5438ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 918.2(9182), lost percentage (lost count): 0.030058810716619474(276), miss order percentage (miss order count): 2.1781746896101068E-4(2), response time: 5441ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 915.5(9155), lost percentage (lost count): 0.030038230475150193(275), miss order percentage (miss order count): 2.184598580010923E-4(2), response time: 5441ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 917.4(9174), lost percentage (lost count): 0.030739045127534337(282), miss order percentage (miss order count): 2.1800741225201656E-4(2), response time: 5441ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 920.3(9203), lost percentage (lost count): 0.027273715092904487(251), miss order percentage (miss order count): 2.1732043898728675E-4(2), response time: 5444ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 916.2(9162), lost percentage (lost count): 0.03077930582842174(282), miss order percentage (miss order count): 2.1829294913774285E-4(2), response time: 5444ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 916.7(9167), lost percentage (lost count): 0.0304352568997491(279), miss order percentage (miss order count): 2.1817388458601506E-4(2), response time: 5444ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 913.5(9135), lost percentage (lost count): 0.031089217296113848(284), miss order percentage (miss order count): 2.1893814997263274E-4(2), response time: 5444ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 920.1(9201), lost percentage (lost count): 0.026084121291164004(240), miss order percentage (miss order count): 2.173676774263667E-4(2), response time: 5444ms, average delay: 0ms
+[2024-05-17 23:44:58.403]: Finished receiving, total count: 82319
+[2024-05-17 23:44:58.403]: totalCount: 82319, totalMiss: 18, totalLost: 2440, totalResponseTime: 48980, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-17 23:44:58.404]: test finished
+[2024-05-17 23:45:12.862]: one time test 
+[2024-05-17 23:45:12.865]: message sent: counter/10/0/1 Duration: 10
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 754.9(7549), lost percentage (lost count): 0.265200688832958(2002), miss order percentage (miss order count): 3.9740362961981717E-4(3), response time: 911ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 746.8(7468), lost percentage (lost count): 0.2785216925549009(2080), miss order percentage (miss order count): 4.017139796464917E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 752.1(7521), lost percentage (lost count): 0.2716394096529717(2043), miss order percentage (miss order count): 3.9888312724371757E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 753.2(7532), lost percentage (lost count): 0.26765799256505574(2016), miss order percentage (miss order count): 3.983005841741901E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 751.0(7510), lost percentage (lost count): 0.27123834886817577(2037), miss order percentage (miss order count): 3.9946737683089215E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 747.9(7479), lost percentage (lost count): 0.2769086776306993(2071), miss order percentage (miss order count): 4.0112314480545525E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.865]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 750.1(7501), lost percentage (lost count): 0.2715637914944674(2037), miss order percentage (miss order count): 3.999466737768298E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.866]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 755.8(7558), lost percentage (lost count): 0.2639587192378936(1995), miss order percentage (miss order count): 3.9693040486901297E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.866]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 753.1(7531), lost percentage (lost count): 0.2686230248306998(2023), miss order percentage (miss order count): 3.9835347231443366E-4(3), response time: 915ms, average delay: 1ms
+[2024-05-17 23:45:27.866]: Finished receiving, total count: 67649
+[2024-05-17 23:45:27.866]: totalCount: 67649, totalMiss: 27, totalLost: 18304, totalResponseTime: 8230, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 9, totalSysInfo: 0
+[2024-05-17 23:45:27.866]: test finished
+[2024-05-17 23:45:49.660]: one time test 
+[2024-05-17 23:45:49.662]: message sent: counter/10/0/1 Duration: 10
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 631.1(6311), lost percentage (lost count): 0.39042940896846773(2464), miss order percentage (miss order count): 0.0017429884328949454(11), response time: 5526ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 629.0(6290), lost percentage (lost count): 0.3976152623211447(2501), miss order percentage (miss order count): 0.0017488076311605724(11), response time: 5530ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 633.3(6333), lost percentage (lost count): 0.3892310121585347(2465), miss order percentage (miss order count): 0.0017369335228169904(11), response time: 5530ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 638.8(6388), lost percentage (lost count): 0.3769567939887289(2408), miss order percentage (miss order count): 0.0017219787100814026(11), response time: 5530ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 628.9(6289), lost percentage (lost count): 0.39847352520273494(2506), miss order percentage (miss order count): 0.0017490857051995548(11), response time: 5531ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 628.5(6285), lost percentage (lost count): 0.3982498011137629(2503), miss order percentage (miss order count): 0.0017501988862370723(11), response time: 5530ms, average delay: 1ms
+[2024-05-17 23:46:04.662]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 619.7(6197), lost percentage (lost count): 0.41423269323866385(2567), miss order percentage (miss order count): 0.0017750524447313217(11), response time: 5536ms, average delay: 1ms
+[2024-05-17 23:46:04.663]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 621.3(6213), lost percentage (lost count): 0.4104297440849831(2550), miss order percentage (miss order count): 0.0017704812489940447(11), response time: 5531ms, average delay: 1ms
+[2024-05-17 23:46:04.663]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 632.2(6322), lost percentage (lost count): 0.39117367921543816(2473), miss order percentage (miss order count): 0.0017399557102182853(11), response time: 5536ms, average delay: 1ms
+[2024-05-17 23:46:04.663]: remote instance number:10, delay: 1, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 643.2(6432), lost percentage (lost count): 0.3664490049751244(2357), miss order percentage (miss order count): 0.001554726368159204(10), response time: 5536ms, average delay: 1ms
+[2024-05-17 23:46:04.663]: Finished receiving, total count: 63060
+[2024-05-17 23:46:04.663]: totalCount: 63060, totalMiss: 109, totalLost: 24794, totalResponseTime: 55316, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 10, totalSysInfo: 0
+[2024-05-17 23:46:04.663]: test finished
+[2024-05-17 23:46:16.858]: one time test 
+[2024-05-17 23:46:16.860]: message sent: counter/10/0/0 Duration: 10
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.3(7913), lost percentage (lost count): 0.05497282952104132(435), miss order percentage (miss order count): 2.527486414760521E-4(2), response time: 918ms, average delay: 1ms
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.2(7912), lost percentage (lost count): 0.054979777553083926(435), miss order percentage (miss order count): 2.527805864509606E-4(2), response time: 921ms, average delay: 1ms
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.1(7911), lost percentage (lost count): 0.054986727341676145(435), miss order percentage (miss order count): 2.528125395019593E-4(2), response time: 921ms, average delay: 1ms
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.0(7910), lost percentage (lost count): 0.054993678887484194(435), miss order percentage (miss order count): 2.5284450063211124E-4(2), response time: 921ms, average delay: 1ms
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.1(7911), lost percentage (lost count): 0.054986727341676145(435), miss order percentage (miss order count): 2.528125395019593E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.861]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.0(7910), lost percentage (lost count): 0.054993678887484194(435), miss order percentage (miss order count): 2.5284450063211124E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.862]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 790.9(7909), lost percentage (lost count): 0.05512707042609685(436), miss order percentage (miss order count): 2.5287646984448094E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.862]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.0(7910), lost percentage (lost count): 0.054993678887484194(435), miss order percentage (miss order count): 2.5284450063211124E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.862]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 790.8(7908), lost percentage (lost count): 0.05513404147698533(436), miss order percentage (miss order count): 2.5290844714213456E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.862]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 791.8(7918), lost percentage (lost count): 0.05481182116696135(434), miss order percentage (miss order count): 2.5258903763576663E-4(2), response time: 924ms, average delay: 1ms
+[2024-05-17 23:46:31.862]: Finished receiving, total count: 79112
+[2024-05-17 23:46:31.862]: totalCount: 79112, totalMiss: 20, totalLost: 4351, totalResponseTime: 9225, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 10, totalSysInfo: 0
+[2024-05-17 23:46:31.863]: test finished
+[2024-05-17 23:46:53.045]: one time test 
+[2024-05-17 23:46:53.046]: message sent: counter/10/0/0 Duration: 10
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 966.8(9668), lost percentage (lost count): 0.10126189491104676(979), miss order percentage (miss order count): 1.034340091021928E-4(1), response time: 5052ms, average delay: 0ms
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 967.8(9678), lost percentage (lost count): 0.10115726389749949(979), miss order percentage (miss order count): 1.0332713370531102E-4(1), response time: 5054ms, average delay: 0ms
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 968.0(9680), lost percentage (lost count): 0.10113636363636364(979), miss order percentage (miss order count): 1.0330578512396694E-4(1), response time: 5054ms, average delay: 0ms
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1002.7(10027), lost percentage (lost count): 2.7429939164256507(27504), miss order percentage (miss order count): 0.9661912835344569(9688), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1069.0(10690), lost percentage (lost count): 2.580355472404116(27584), miss order percentage (miss order count): 0.905799812909261(9683), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.046]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1085.4(10854), lost percentage (lost count): 2.540998710152939(27580), miss order percentage (miss order count): 0.8923899023401511(9686), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.047]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1085.0(10850), lost percentage (lost count): 2.5423041474654378(27584), miss order percentage (miss order count): 0.8924423963133641(9683), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.047]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1084.8(10848), lost percentage (lost count): 2.542957227138643(27586), miss order percentage (miss order count): 0.8924225663716814(9681), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.047]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1085.3(10853), lost percentage (lost count): 2.541324979268405(27581), miss order percentage (miss order count): 0.8924721275223441(9686), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.047]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1085.1(10851), lost percentage (lost count): 2.541977697908027(27583), miss order percentage (miss order count): 0.8929130955672289(9689), response time: 1ms, average delay: 1ms
+[2024-05-17 23:47:08.047]: Finished receiving, total count: 103999
+[2024-05-17 23:47:08.047]: totalCount: 103999, totalMiss: 67799, totalLost: 195939, totalResponseTime: 15167, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 7, totalSysInfo: 0
+[2024-05-17 23:47:08.047]: test finished
+[2024-05-18 00:20:21.341]: one time test 
+[2024-05-18 00:20:21.343]: message sent: counter/10/0/0 Duration: 60
+[2024-05-18 00:21:26.343]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 825.1666666666666(49510), lost percentage (lost count): 0.25485760452433853(12618), miss order percentage (miss order count): 3.2316703696222984E-4(16), response time: 5386ms, average delay: 1ms
+[2024-05-18 00:21:26.343]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 746.1333333333333(44768), lost percentage (lost count): 0.19974088634739098(8942), miss order percentage (miss order count): 2.90385989992852E-4(13), response time: 5391ms, average delay: 1ms
+[2024-05-18 00:21:26.343]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 825.0(49500), lost percentage (lost count): 0.254989898989899(12622), miss order percentage (miss order count): 3.2323232323232324E-4(16), response time: 5392ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 825.0(49500), lost percentage (lost count): 0.254989898989899(12622), miss order percentage (miss order count): 3.2323232323232324E-4(16), response time: 5391ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 824.8166666666667(49489), lost percentage (lost count): 0.2551476085594779(12627), miss order percentage (miss order count): 3.2330416860312393E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 824.7666666666667(49486), lost percentage (lost count): 0.25520349189669805(12629), miss order percentage (miss order count): 3.2332376833852E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 824.7833333333333(49487), lost percentage (lost count): 0.2551983349162406(12629), miss order percentage (miss order count): 3.233172348293491E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 824.8833333333333(49493), lost percentage (lost count): 0.255086577899905(12625), miss order percentage (miss order count): 3.232780393186915E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 824.8333333333334(49490), lost percentage (lost count): 0.25516265912305514(12628), miss order percentage (miss order count): 3.2329763588603757E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 825.0(49500), lost percentage (lost count): 0.25515151515151513(12630), miss order percentage (miss order count): 3.2323232323232324E-4(16), response time: 5398ms, average delay: 1ms
+[2024-05-18 00:21:26.344]: Finished receiving, total count: 490223
+[2024-05-18 00:21:26.344]: totalCount: 490223, totalMiss: 157, totalLost: 122572, totalResponseTime: 53948, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 10, totalSysInfo: 0
+[2024-05-18 00:21:26.345]: test finished
+[2024-05-18 00:30:32.721]: Iteration test
+[2024-05-18 00:30:32.723]: message sent: counter/1/0/0 Duration: 60
+[2024-05-18 00:31:34.728]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 7010.483333333334(420629), lost percentage (lost count): 0.2062411293562736(86751), miss order percentage (miss order count): 1.9019135627833554E-5(8), response time: 923ms, average delay: 0ms
+[2024-05-18 00:31:34.728]: Finished receiving, total count: 420629
+[2024-05-18 00:31:34.728]: totalCount: 420629, totalMiss: 8, totalLost: 86751, totalResponseTime: 923, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-18 00:31:34.730]: message sent: counter/1/0/0 Duration: 60
+[2024-05-18 00:32:39.733]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 6220.95(373257), lost percentage (lost count): 0.514393567970594(192001), miss order percentage (miss order count): 0.9052422325636224(337888), response time: 1ms, average delay: 0ms
+[2024-05-18 00:32:39.733]: Finished receiving, total count: 793886
+[2024-05-18 00:32:39.733]: totalCount: 793886, totalMiss: 337896, totalLost: 278752, totalResponseTime: 924, totalInstance: 2, totalRound: 2, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-18 00:32:39.733]: test finished
+[2024-05-18 00:35:23.266]: Iteration test
+[2024-05-18 00:35:23.269]: message sent: counter/1/0/0 Duration: 5
+[2024-05-18 00:35:30.269]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 11639.6(58198), lost percentage (lost count): 0.10794185367194749(6282), miss order percentage (miss order count): 5.154816316711915E-5(3), response time: 920ms, average delay: 0ms
+[2024-05-18 00:35:30.269]: Finished receiving, total count: 58198
+[2024-05-18 00:35:30.269]: totalCount: 58198, totalMiss: 3, totalLost: 6282, totalResponseTime: 920, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-18 00:35:30.271]: message sent: counter/2/0/0 Duration: 5
+[2024-05-18 00:35:37.279]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 8287.0(41435), lost percentage (lost count): 1.1167853264148666(46274), miss order percentage (miss order count): 0.43941112585978037(18207), response time: 0ms, average delay: 0ms
+[2024-05-18 00:35:37.279]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 5886.8(29435), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 592ms, average delay: 0ms
+[2024-05-18 00:35:37.279]: Finished receiving, total count: 129081
+[2024-05-18 00:35:37.279]: totalCount: 129081, totalMiss: 18217, totalLost: 52549, totalResponseTime: 1512, totalInstance: 3, totalRound: 2, totalDropped: 0, totalAverageDelay: 2, totalSysInfo: 0
+[2024-05-18 00:35:37.280]: message sent: counter/3/0/0 Duration: 5
+[2024-05-18 00:35:44.281]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 4913.4(24567), lost percentage (lost count): 0.7424593967517401(18240), miss order percentage (miss order count): 4.0705010786827856E-5(1), response time: 3ms, average delay: 0ms
+[2024-05-18 00:35:44.281]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 4913.6(24568), lost percentage (lost count): 1.1991615109084988(29461), miss order percentage (miss order count): 4.070335395636601E-5(1), response time: 3ms, average delay: 0ms
+[2024-05-18 00:35:44.281]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 3593.6(17968), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1102ms, average delay: 0ms
+[2024-05-18 00:35:44.281]: Finished receiving, total count: 196184
+[2024-05-18 00:35:44.281]: totalCount: 196184, totalMiss: 18219, totalLost: 100250, totalResponseTime: 2620, totalInstance: 6, totalRound: 3, totalDropped: 0, totalAverageDelay: 2, totalSysInfo: 0
+[2024-05-18 00:35:44.282]: message sent: counter/4/0/0 Duration: 5
+[2024-05-18 00:35:51.282]: remote instance number:4, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 3770.8(18854), lost percentage (lost count): 1.9067571868038613(35950), miss order percentage (miss order count): 0.36374244192213856(6858), response time: 7002ms, average delay: 0ms
+[2024-05-18 00:35:51.282]: remote instance number:4, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 3770.6(18853), lost percentage (lost count): 1.906911366891211(35951), miss order percentage (miss order count): 0.9589455259109956(18079), response time: 7002ms, average delay: 0ms
+[2024-05-18 00:35:51.282]: remote instance number:4, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 3770.6(18853), lost percentage (lost count): 0.675595395958203(12737), miss order percentage (miss order count): 0.2775155147721848(5232), response time: 7002ms, average delay: 0ms
+[2024-05-18 00:35:51.282]: remote instance number:4, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 2472.0(12360), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1746ms, average delay: 0ms
+[2024-05-18 00:35:51.282]: Finished receiving, total count: 265104
+[2024-05-18 00:35:51.282]: totalCount: 265104, totalMiss: 48388, totalLost: 184888, totalResponseTime: 25372, totalInstance: 10, totalRound: 4, totalDropped: 0, totalAverageDelay: 2, totalSysInfo: 0
+[2024-05-18 00:35:51.283]: message sent: counter/5/0/0 Duration: 5
+[2024-05-18 00:35:58.283]: remote instance number:5, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 2290.6(11453), lost percentage (lost count): 1.3355452719811403(15296), miss order percentage (miss order count): 3.4925347070636516E-4(4), response time: 7000ms, average delay: 0ms
+[2024-05-18 00:35:58.283]: remote instance number:5, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 2290.4(11452), lost percentage (lost count): 1.7584701362207475(20138), miss order percentage (miss order count): 0.3312958435207824(3794), response time: 7000ms, average delay: 0ms
+[2024-05-18 00:35:58.283]: remote instance number:5, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 2290.4(11452), lost percentage (lost count): 0.8443066713237862(9669), miss order percentage (miss order count): 0.12364652462451974(1416), response time: 7000ms, average delay: 0ms
+[2024-05-18 00:35:58.283]: remote instance number:5, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 2290.6(11453), lost percentage (lost count): 0.9515410809394919(10898), miss order percentage (miss order count): 0.4350825111324544(4983), response time: 7000ms, average delay: 0ms
+[2024-05-18 00:35:58.283]: remote instance number:5, delay: 0, remoteQos: 0, localQos: 0, duration: 5s
+message rate per-second (count): 996.0(4980), lost percentage (lost count): 0.7449799196787149(3710), miss order percentage (miss order count): 4.0160642570281126E-4(2), response time: 2701ms, average delay: 0ms
+[2024-05-18 00:35:58.283]: Finished receiving, total count: 315894
+[2024-05-18 00:35:58.283]: totalCount: 315894, totalMiss: 58587, totalLost: 244599, totalResponseTime: 56073, totalInstance: 15, totalRound: 5, totalDropped: 0, totalAverageDelay: 2, totalSysInfo: 0
+[2024-05-18 00:36:46.253]: Iteration test
+[2024-05-18 00:36:46.254]: message sent: counter/1/0/0 Duration: 60
+[2024-05-18 00:37:51.254]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 7814.2(468852), lost percentage (lost count): 0.2385358279371742(111838), miss order percentage (miss order count): 2.3461561430899303E-5(11), response time: 923ms, average delay: 0ms
+[2024-05-18 00:37:51.254]: Finished receiving, total count: 468852
+[2024-05-18 00:37:51.254]: totalCount: 468852, totalMiss: 11, totalLost: 111838, totalResponseTime: 923, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-18 00:37:51.256]: message sent: counter/2/0/0 Duration: 60
+[2024-05-18 00:38:56.274]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 3933.95(236037), lost percentage (lost count): 1.6230209670517757(383093), miss order percentage (miss order count): 0.8922372339929757(210601), response time: 248ms, average delay: 0ms
+[2024-05-18 00:38:56.274]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 3615.366666666667(216922), lost percentage (lost count): 0.7365827348079033(159781), miss order percentage (miss order count): 1.014189432146117E-4(22), response time: 3886ms, average delay: 0ms
+[2024-05-18 00:38:56.274]: Finished receiving, total count: 921811
+[2024-05-18 00:38:56.274]: totalCount: 921811, totalMiss: 210634, totalLost: 654712, totalResponseTime: 5057, totalInstance: 3, totalRound: 2, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-18 00:38:56.275]: message sent: counter/3/0/0 Duration: 60
+[2024-05-18 00:40:01.280]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 2424.3166666666666(145459), lost percentage (lost count): 1.6666139599474765(242424), miss order percentage (miss order count): 0.9504327679964801(138249), response time: 0ms, average delay: 0ms
+[2024-05-18 00:40:01.280]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 2424.4(145464), lost percentage (lost count): 1.7263377880437771(251120), miss order percentage (miss order count): 0.9504344717593356(138254), response time: 0ms, average delay: 0ms
+[2024-05-18 00:40:01.280]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 2277.0833333333335(136625), lost percentage (lost count): 0.8363110704483074(114261), miss order percentage (miss order count): 1.537053979871912E-4(21), response time: 2285ms, average delay: 0ms
+[2024-05-18 00:40:01.280]: Finished receiving, total count: 1349362
+[2024-05-18 00:40:01.280]: totalCount: 1349362, totalMiss: 487158, totalLost: 1262517, totalResponseTime: 7342, totalInstance: 6, totalRound: 3, totalDropped: 0, totalAverageDelay: 16, totalSysInfo: 0
+[2024-05-18 00:49:53.970]: Iteration test
+[2024-05-18 00:49:53.972]: message sent: counter/1/0/0 Duration: 60
+[2024-05-18 00:50:58.972]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 21518.133333333335(1291088), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 32ms, average delay: 0ms
+[2024-05-18 00:50:58.972]: Finished receiving, total count: 1291088
+[2024-05-18 00:50:58.972]: totalCount: 1291088, totalMiss: 0, totalLost: 0, totalResponseTime: 32, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:14:00.501]: Iteration test
+[2024-05-23 16:14:00.504]: message sent: counter/1/0/0 Duration: 60
+[2024-05-23 16:15:05.509]: remote instance number:1, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 21257.216666666667(1275433), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 37ms, average delay: 0ms
+[2024-05-23 16:15:05.509]: Finished receiving, total count: 1275433
+[2024-05-23 16:15:05.509]: totalCount: 1275433, totalMiss: 0, totalLost: 0, totalResponseTime: 37, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:15:05.513]: message sent: counter/2/0/0 Duration: 60
+[2024-05-23 16:16:10.514]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 10684.75(641085), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1ms, average delay: 0ms
+[2024-05-23 16:16:10.514]: remote instance number:2, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 10684.75(641085), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1ms, average delay: 0ms
+[2024-05-23 16:16:10.514]: Finished receiving, total count: 2557603
+[2024-05-23 16:16:10.514]: totalCount: 2557603, totalMiss: 0, totalLost: 0, totalResponseTime: 39, totalInstance: 3, totalRound: 2, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:16:10.519]: message sent: counter/3/0/0 Duration: 60
+[2024-05-23 16:17:15.519]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 6475.6(388536), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:17:15.520]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 6475.6(388536), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1ms, average delay: 0ms
+[2024-05-23 16:17:15.520]: remote instance number:3, delay: 0, remoteQos: 0, localQos: 0, duration: 60s
+message rate per-second (count): 6475.6(388536), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1ms, average delay: 0ms
+[2024-05-23 16:17:15.520]: Finished receiving, total count: 3723211
+[2024-05-23 16:17:15.520]: totalCount: 3723211, totalMiss: 0, totalLost: 0, totalResponseTime: 41, totalInstance: 6, totalRound: 3, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:17:47.870]: Iteration test
+[2024-05-23 16:17:47.872]: message sent: counter/1/0/0 Duration: 1
+[2024-05-23 16:17:53.873]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:17:53.873]: Finished receiving, total count: 0
+[2024-05-23 16:17:53.873]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -1, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:17:53.874]: message sent: counter/2/0/0 Duration: 1
+[2024-05-23 16:17:59.887]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:17:59.887]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:17:59.887]: Finished receiving, total count: 0
+[2024-05-23 16:17:59.887]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -3, totalInstance: 3, totalRound: 2, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:17:59.894]: message sent: counter/3/0/0 Duration: 1
+[2024-05-23 16:18:05.900]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:05.900]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:05.900]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:05.900]: Finished receiving, total count: 0
+[2024-05-23 16:18:05.900]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -6, totalInstance: 6, totalRound: 3, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:18:05.901]: message sent: counter/4/0/0 Duration: 1
+[2024-05-23 16:18:11.902]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:11.902]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:11.902]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:11.902]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:11.903]: Finished receiving, total count: 0
+[2024-05-23 16:18:11.903]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -10, totalInstance: 10, totalRound: 4, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:18:11.905]: message sent: counter/5/0/0 Duration: 1
+[2024-05-23 16:18:17.911]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:17.911]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:17.911]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:17.911]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:17.911]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:18:17.911]: Finished receiving, total count: 0
+[2024-05-23 16:18:17.911]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -15, totalInstance: 15, totalRound: 5, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:18:46.341]: Iteration test
+[2024-05-23 16:18:46.344]: message sent: counter/1/0/0 Duration: 10
+[2024-05-23 16:19:01.359]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:01.359]: Finished receiving, total count: 0
+[2024-05-23 16:19:01.359]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -1, totalInstance: 1, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:19:01.361]: message sent: counter/2/0/0 Duration: 10
+[2024-05-23 16:19:16.363]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:16.364]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:16.364]: Finished receiving, total count: 0
+[2024-05-23 16:19:16.364]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -3, totalInstance: 3, totalRound: 2, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:19:16.366]: message sent: counter/3/0/0 Duration: 10
+[2024-05-23 16:19:31.372]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:31.372]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:31.372]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:31.373]: Finished receiving, total count: 0
+[2024-05-23 16:19:31.373]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -6, totalInstance: 6, totalRound: 3, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:19:31.376]: message sent: counter/4/0/0 Duration: 10
+[2024-05-23 16:19:46.391]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:46.391]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:46.391]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:46.391]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:19:46.391]: Finished receiving, total count: 0
+[2024-05-23 16:19:46.391]: totalCount: 0, totalMiss: 0, totalLost: 0, totalResponseTime: -10, totalInstance: 10, totalRound: 4, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:25:42.685]: one time test 
+[2024-05-23 16:25:42.687]: message sent: counter/10/0/0 Duration: 10
+[2024-05-23 16:25:57.689]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1656.4(16564), lost percentage (lost count): 4.467399178942284(73998), miss order percentage (miss order count): 1.207437816952427E-4(2), response time: 13ms, average delay: 0ms
+[2024-05-23 16:25:57.689]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.689]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 146.7(1467), lost percentage (lost count): 50.15746421267894(73581), miss order percentage (miss order count): 6.816632583503749E-4(1), response time: 19ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1254.4(12544), lost percentage (lost count): 5.89875637755102(73994), miss order percentage (miss order count): 1.5943877551020407E-4(2), response time: 19ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:25:57.690]: Finished receiving, total count: 30575
+[2024-05-23 16:25:57.690]: totalCount: 30575, totalMiss: 5, totalLost: 221573, totalResponseTime: 44, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:25:57.691]: test finished
+[2024-05-23 16:27:43.455]: one time test 
+[2024-05-23 16:27:43.458]: message sent: counter/10/0/0 Duration: 10
+[2024-05-23 16:27:58.459]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:27:58.459]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:27:58.460]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:27:58.460]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:27:58.460]: remote instance number:0, delay: 0, remoteQos: 0, localQos: 0, duration: 0s
+message rate per-second (count): 0(0), lost percentage (lost count): 0(0), miss order percentage (miss order count): 0(0), response time: 0ms, average delay: 0ms
+[2024-05-23 16:27:58.460]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1311.5(13115), lost percentage (lost count): 0.7046892870758673(9242), miss order percentage (miss order count): 6.862371330537552E-4(9), response time: 1005ms, average delay: 1ms
+[2024-05-23 16:27:58.461]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1309.7(13098), lost percentage (lost count): 0.707894335012979(9272), miss order percentage (miss order count): 6.871278057718735E-4(9), response time: 998ms, average delay: 1ms
+[2024-05-23 16:27:58.461]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1304.1(13042), lost percentage (lost count): 0.7144609722435209(9318), miss order percentage (miss order count): 6.900782088636713E-4(9), response time: 1005ms, average delay: 1ms
+[2024-05-23 16:27:58.461]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1307.1(13071), lost percentage (lost count): 0.7105806747762222(9288), miss order percentage (miss order count): 6.885471654808355E-4(9), response time: 1005ms, average delay: 1ms
+[2024-05-23 16:27:58.461]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1304.1(13041), lost percentage (lost count): 0.7150525266467296(9325), miss order percentage (miss order count): 6.900782088636713E-4(9), response time: 1005ms, average delay: 1ms
+[2024-05-23 16:27:58.461]: Finished receiving, total count: 65378
+[2024-05-23 16:27:58.461]: totalCount: 65378, totalMiss: 45, totalLost: 46445, totalResponseTime: 5013, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 7, totalSysInfo: 0
+[2024-05-23 16:27:58.463]: test finished
+[2024-05-23 16:31:19.799]: one time test 
+[2024-05-23 16:31:19.802]: message sent: counter/10/0/0 Duration: 10
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1569ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1570ms, average delay: 0ms
+[2024-05-23 16:31:34.804]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1571ms, average delay: 0ms
+[2024-05-23 16:31:34.805]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1571ms, average delay: 0ms
+[2024-05-23 16:31:34.805]: remote instance number:10, delay: 0, remoteQos: 0, localQos: 0, duration: 10s
+message rate per-second (count): 1458.7(14587), lost percentage (lost count): 0.0(0), miss order percentage (miss order count): 0.0(0), response time: 1571ms, average delay: 0ms
+[2024-05-23 16:31:34.805]: Finished receiving, total count: 145870
+[2024-05-23 16:31:34.805]: totalCount: 145870, totalMiss: 0, totalLost: 0, totalResponseTime: 15702, totalInstance: 10, totalRound: 1, totalDropped: 0, totalAverageDelay: 0, totalSysInfo: 0
+[2024-05-23 16:31:34.806]: test finished
